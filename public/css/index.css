@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+}
+main {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    gap: 1rem;
+    width: 80%;
+    margin: auto;
+}
+p{
+    text-align: center;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+.btns {
+    display: flex;
+    gap: 1rem;
+}
+.btn-incrire {
+    padding: 8px 12px;
+    background-color: greenyellow;
+    border: none;
+    border-radius: 2px;
+    transition: background-color ease 1s;
+}
+.btn-connecter{
+    padding: 8px 12px;
+    background-color: #fff2e6;
+    border: none;
+    border-radius: 2px;
+    transition: color ease 1s;
+}
+.btn-incrire:hover{
+    background-color: aliceblue;
+    color: black;
+    cursor: pointer;
+}
+.btn-connecter:hover{
+    background-color: aliceblue;
+    color: black;
+    cursor: pointer;
+}
