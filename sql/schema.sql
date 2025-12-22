@@ -1,4 +1,5 @@
 CREATE DATABASE Garden;
+
 use Garden;
 
 CREATE Table User (
@@ -6,6 +7,9 @@ CREATE Table User (
     nom VARCHAR(30),
     password VARCHAR(50)
 );
+ALTER TABLE User 
+MODIFY COLUMN password VARCHAR(255);
+
 ALTER TABLE user
 MODIFY nom VARCHAR(30) UNIQUE;
 CREATE TABLE Theme(
@@ -17,6 +21,7 @@ CREATE TABLE Theme(
     constraint fk_user FOREIGN KEY (id_user) REFERENCES User(id)
 );
 select * from Theme;
+DELETE FROM theme where id = 1;
 create table Tag(
     id int PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(30)
